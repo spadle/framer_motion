@@ -46,7 +46,8 @@ export default function ScrollVideo() {
         {/* Video — never played, only scrubbed */}
         <video
           ref={videoRef}
-          src="/drone.mp4"
+          src="https://pub-222baf437b364cc4beccffff486e963f.r2.dev/drone.mp4"
+          crossOrigin="anonymous"
           muted
           playsInline
           preload="auto"
